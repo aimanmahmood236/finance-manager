@@ -1,0 +1,25 @@
+# Database
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+myvenv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Local settings
+*.local.py
+
+# Media files
+media/
